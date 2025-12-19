@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CameraFilterEngine</string>
+
+    <string name="camera_required_title">Camera required</string>
+    <string name="camera_required_message">Camera permission is required to capture photos. Please grant the permission.</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="camera_permission_denied_title">Camera permission denied</string>
+    <string name="camera_permission_denied_message">Camera permission is required to capture photos. Please grant the permission from settings.</string>
+    <string name="text_allow_camera_permission">Camera permission required to capture photos.</string>
+    <string name="action_re_request_camera_permission">Re-request camera permission</string>
+    <string name="text_frame_time">%.2f ms</string>
+</resources>
