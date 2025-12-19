@@ -142,6 +142,7 @@ This design prevents:
 Frame processing time may vary depending on CPU scheduling, memory access,
 and overall system load. In real-time systems, this variability is expected,
 so frame times are measured directly without additional smoothing.
+
 ---
 
 ## Limitations & Future Improvements
@@ -153,6 +154,7 @@ so frame times are measured directly without additional smoothing.
 These limitations are intentional trade-offs to keep the prototype focused
 on architectural clarity, data flow, and lifecycle safety rather than
 feature completeness.
+
 ---
 
 ## How to Run
